@@ -135,8 +135,9 @@ footer p {
 
 /* Transition code from https://modern-css-layouts.com/css-only-micro-interactions-animations/dialog-and-popover-animations/animating-dialog-open-and-close/ */
 dialog {
-	max-width: calc(
-		100vw - env(safe-area-inset-left) - env(safe-area-inset-right) - 2rem
+	max-width: min(
+		calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right) - 2rem),
+		720px
 	);
 	max-height: calc(
 		100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 2rem
