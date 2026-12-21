@@ -4,15 +4,18 @@
 	box-sizing: border-box;
 }
 
+:root {
+	--edge-top-background: #11132f;
+	--edge-bottom-background: #f1f1f2;
+}
+
 html {
-	padding-top: env(safe-area-inset-top);
-	padding-right: env(safe-area-inset-right);
-	padding-bottom: env(safe-area-inset-bottom);
-	padding-left: env(safe-area-inset-left);
+	background-color: var(--edge-top-background);
 }
 
 body {
 	background-image: url("background.png");
+	background-color: var(--edge-bottom-background);
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -22,13 +25,51 @@ body {
 	font-optical-sizing: auto;
 	font-size: min(18px);
 	text-wrap-style: balance;
-	padding: 16px;
 	display: flex;
 	flex-direction: column;
 	gap: 32px;
 	margin: 0;
-	padding: 0;
+	padding:
+		max(16px, env(safe-area-inset-top))
+		max(16px, env(safe-area-inset-right))
+		max(16px, env(safe-area-inset-bottom))
+		max(16px, env(safe-area-inset-left));
 	min-height: 100vh;
+	min-height: 100dvh;
+}
+
+.edge-top,
+.edge-bottom {
+	position: fixed;
+	right: 0;
+	left: 0;
+	z-index: 10;
+	pointer-events: none;
+}
+
+.edge-top {
+	top: 0;
+	height: max(12px, env(safe-area-inset-top));
+}
+
+.edge-bottom {
+	bottom: 0;
+	height: max(12px, env(safe-area-inset-bottom));
+}
+
+.edge-top::after,
+.edge-bottom::after {
+	position: absolute;
+	inset: 0;
+	content: "";
+}
+
+.edge-top::after {
+	background: var(--edge-top-background);
+}
+
+.edge-bottom::after {
+	background: var(--edge-bottom-background);
 }
 
 header #count {
@@ -51,7 +92,7 @@ main {
 	margin: 16px auto;
 }
 
-#treeImage {
+#treeimg {
 	display: block;
 	width: 300px;
 	max-width: 80vw;
@@ -130,6 +171,15 @@ footer p {
 
 /* Transition code from https://modern-css-layouts.com/css-only-micro-interactions-animations/dialog-and-popover-animations/animating-dialog-open-and-close/ */
 dialog {
+	max-width: calc(
+		100vw - env(safe-area-inset-left) - env(safe-area-inset-right) - 2rem
+	);
+	max-height: calc(
+		100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 2rem
+	);
+	max-height: calc(
+		100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 2rem
+	);
 	border-radius: 2rem;
 	/* CLOSED values (and the exit transition, which runs INTO this state). */
 	opacity: 0;
