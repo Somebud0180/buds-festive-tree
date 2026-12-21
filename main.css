@@ -4,8 +4,18 @@
 	box-sizing: border-box;
 }
 
+html,
 body {
-	background: linear-gradient(to bottom, #0e182d 5%, #142039);
+	margin: 0;
+	padding: 0;
+	min-height: 100vh;
+}
+
+body {
+	background-image: url("background.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
 	color: white;
 	text-align: center;
 	font-family: "Playpen Sans Deva", cursive;
@@ -13,7 +23,6 @@ body {
 	font-size: min(18px);
 	text-wrap-style: balance;
 	padding: 16px;
-	min-height: 100vh;
 	display: flex;
 	flex-direction: column;
 	gap: 32px;
@@ -107,6 +116,12 @@ footer a {
 	color: aliceblue;
 	text-decoration: none;
 	font-weight: bold;
+}
+
+footer p {
+	color: black;
+	font-size: small;
+	text-shadow: 2px 2px 8px rgba(255, 255, 255, 0.25);
 }
 
 /* Transition code from https://modern-css-layouts.com/css-only-micro-interactions-animations/dialog-and-popover-animations/animating-dialog-open-and-close/ */
