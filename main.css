@@ -14,12 +14,23 @@ body {
 	text-wrap-style: balance;
 	padding: 16px;
 	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+header #count {
+	width: fit-content;
+	background-color: rgb(48, 117, 177);
+	border-radius: 10rem;
+	padding: 0.5rem 2rem;
+	margin: 0 auto;
 }
 
 main {
 	display: flex;
 	flex-direction: column;
-	gap: 16px;
+	gap: 32px;
 }
 
 #tree {
@@ -55,9 +66,12 @@ main {
 
 button {
 	width: fit-content;
-	padding: 0.5rem 1rem;
+	padding: 0.5rem 1.5rem;
 	border-radius: 2rem;
 	margin: 0 auto;
+	font-family: "Playpen Sans Deva", cursive;
+	font-optical-sizing: auto;
+	font-size: 1rem;
 }
 
 .outline {
