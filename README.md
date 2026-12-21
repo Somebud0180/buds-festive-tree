@@ -1,4 +1,4 @@
-# Bud's Festive Tree
+# [Bud's Festive Tree](https://somebud0180.github.io/buds-festive-tree/)
 ### An interactive website where you can leave messages!
 <img width="50%" alt="Website Screenshot" src="https://github.com/user-attachments/assets/9c67fc8b-8967-47b1-b26d-3aa2777767c3" />
 
