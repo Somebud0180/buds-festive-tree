@@ -98,3 +98,85 @@ footer a {
 	text-decoration: none;
 	font-weight: bold;
 }
+
+dialog {
+	border-radius: 2rem;
+}
+
+dialog h2,
+dialog p {
+	margin: 0;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	align-items: baseline;
+}
+
+form .labelInput {
+	display: flex;
+	flex-direction: column;
+	align-items: baseline;
+}
+
+.sideStack {
+	display: flex;
+	flex-direction: row;
+	margin: 0 auto;
+	gap: 1rem;
+}
+
+.note {
+	width: fit-content;
+	background-color: antiquewhite;
+	font-size: small;
+	border-radius: 2rem;
+	padding: 0.5rem 1rem;
+	margin: 0.5rem auto;
+}
+
+input {
+	padding: 0.25rem;
+	border-radius: 0.25rem;
+	font-size: medium;
+	width: 80%;
+}
+
+textarea {
+	padding: 0.25rem;
+	border-radius: 0.25rem;
+}
+
+#nameNote {
+	font-size: small;
+	margin: 0;
+}
+
+#picker {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+#picker input {
+	position: absolute;
+	opacity: 0;
+}
+
+#picker img {
+	width: 56px;
+	height: 56px;
+	padding: 4px;
+	object-fit: contain;
+	border: 3px solid transparent;
+	border-radius: 12px;
+	cursor: pointer;
+	transition: border-color 0.2s ease-in-out;
+}
+
+#picker input:checked + img {
+	border-color: green;
+	background: #e5f3e9;
+}

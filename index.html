@@ -53,26 +53,32 @@
 					/></label>
 				</div>
 
-				<label for="nameInput"
-					>your name (include or use your username if ur from my
-					socials!)</label
-				>
-				<input id="nameInput" type="text" maxlength="30" required />
+				<div class="labelInput">
+					<label for="nameInput">your name</label>
+					<p id="nameNote">
+						(include or use your username if ur from my socials!)
+					</p>
+					<input id="nameInput" type="text" maxlength="30" required />
+				</div>
 
-				<label for="messageInput">your message</label>
-				<textarea
-					id="messageInput"
-					maxlength="200"
-					rows="4"
-					required
-				></textarea>
+				<div class="labelInput">
+					<label for="messageInput">your message</label>
+					<textarea
+						id="messageInput"
+						maxlength="200"
+						rows="4"
+						required
+					></textarea>
+				</div>
 
 				<p class="note">
 					This page and your messages are public so keep that in mind. ^w^
 				</p>
 
-				<button type="submit">hang ornament on tree :D</button>
-				<button type="button" id="formCancel" class="outline">cancel</button>
+				<div class="sideStack">
+					<button type="submit">hang ornament on tree :D</button>
+					<button type="button" id="formCancel" class="outline">cancel</button>
+				</div>
 			</form>
 		</dialog>
 
