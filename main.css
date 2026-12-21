@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Playpen+Sans+Deva:wght@100..800&family=Varela+Round&display=swap");
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	background: linear-gradient(to bottom, #0e182d 5%, #142039);
+	color: white;
+	text-align: center;
+	font-family: "Playpen Sans Deva", cursive;
+	font-optical-sizing: auto;
+	font-size: min(18px);
+	text-wrap-style: balance;
+	padding: 16px;
+	min-height: 100vh;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+#tree {
+	position: relative;
+	width: fit-content;
+	margin: 16px auto;
+}
+
+#treeImage {
+	display: block;
+	width: 300px;
+	max-width: 80vw;
+	height: auto;
+}
+
+#tree.placing {
+	outline: 3px dashed gold;
+}
+
+.gift {
+	position: absolute;
+	width: 10%;
+	transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+	transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+	pointer-events: none;
+}
+
+button {
+	width: fit-content;
+	padding: 0.5rem 1rem;
+	border-radius: 2rem;
+	margin: 0 auto;
+}
+
+.outline {
+	background: transparent;
+	color: inherit;
+}
+
+h1 {
+	font-size: 1.5rem;
+}
