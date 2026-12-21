@@ -82,3 +82,19 @@ button {
 h1 {
 	font-size: 1.5rem;
 }
+
+footer * {
+	margin: 2px auto;
+}
+
+.footer-separator {
+	border: none;
+	border-top: 2px solid aliceblue;
+	margin: 20px auto;
+}
+
+footer a {
+	color: aliceblue;
+	text-decoration: none;
+	font-weight: bold;
+}
