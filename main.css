@@ -63,8 +63,15 @@ main {
 	height: auto;
 }
 
-#tree.placing {
-	outline: 3px dashed gold;
+#treeout {
+	position: absolute;
+	bottom: -6px;
+	display: block;
+	width: 300px;
+	max-width: 82vw;
+	height: auto;
+	opacity: 0;
+	transition: opacity 0.2s ease;
 }
 
 .gift {
