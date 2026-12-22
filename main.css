@@ -50,10 +50,14 @@ main {
 	gap: 32px;
 }
 
+#hint {
+	margin: 0 auto;
+}
+
 #tree {
 	position: relative;
 	width: fit-content;
-	margin: 16px auto;
+	margin: 0 auto;
 }
 
 #treeimg {
